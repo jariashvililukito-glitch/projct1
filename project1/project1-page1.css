@@ -1,0 +1,104 @@
+.div1template {
+    width: 100%;
+    height: 1200px;
+    display: flex;
+
+
+
+
+}
+
+.bimgdi {
+    display: flex;
+}
+
+.b1 {
+
+    width: 100%;
+    height: 100%;
+    background-image: url(resized_600px.png);
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+}
+
+body {
+    margin: 0;
+}
+
+.font1 {
+    font-family: 'Gill Sans';
+    font-size: 100px;
+    color: azure;
+    margin-left: 600px;
+
+}
+
+.font2 {
+    font-family: 'Franklin Gothic Medium';
+    font-size: 30px;
+    color: azure;
+    margin-top: 40px;
+}
+
+.links {
+    background-color: bisque;
+    width: 100%;
+    height: 750px;
+    margin-top: 60px;
+
+
+
+}
+
+.linksflex {
+    display: flex;
+    justify-content: space-around;
+
+    gap: 40px;
+    width: 100%;
+}
+
+.b1 {}
+
+.b2 {}
+
+.b4 {
+
+    margin-top: 100px;
+
+}
+
+.b3 {
+
+    margin-top: 100px;
+    margin: 0;
+    padding: 0
+}
+
+.gridpage {
+    height: 600px;
+    width: 100%;
+    background-color: burlywood;
+    display: flex;
+}
+
+.grid {
+    display: grid;
+    width: 600px;
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: auto;
+    gap: 10px;
+    margin-left: 500px;
+    align-items: center;
+
+
+
+
+}
+
+.tm {
+    width: 200px;
+    height: 200px;
+}
